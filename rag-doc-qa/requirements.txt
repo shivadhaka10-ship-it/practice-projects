@@ -1,0 +1,9 @@
+# The default pipeline (TF-IDF retrieval + extractive answers + evaluation)
+# uses only the Python standard library — nothing to install here.
+#
+# Optional, to generate fluent answers with the Claude API:
+#   - no package needed; the call uses urllib from the standard library.
+#   - set the ANTHROPIC_API_KEY environment variable (see README).
+#
+# Planned extension (dense-embedding retriever), not required to run:
+#   sentence-transformers>=2.2

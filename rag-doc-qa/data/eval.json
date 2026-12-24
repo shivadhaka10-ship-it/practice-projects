@@ -1,0 +1,23 @@
+{
+  "description": "Hand-labelled QA set over the Meridian docs. 'answerable' questions have a gold answer and the doc that contains it; 'unanswerable' questions are not covered by the docs and the system should abstain.",
+  "questions": [
+    {"q": "How much does the Team plan cost per user?", "answerable": true, "gold_doc": "pricing", "gold_keywords": ["$12", "12 per user", "annually"]},
+    {"q": "How many users can the Free plan have?", "answerable": true, "gold_doc": "pricing", "gold_keywords": ["3 users", "up to 3"]},
+    {"q": "Which HTTP header do I use to authenticate an API request with an API key?", "answerable": true, "gold_doc": "api-authentication", "gold_keywords": ["Authorization", "Bearer"]},
+    {"q": "How long does the old API key keep working after I rotate it?", "answerable": true, "gold_doc": "api-authentication", "gold_keywords": ["24-hour", "24 hour", "grace period"]},
+    {"q": "What is the API rate limit on the Business plan?", "answerable": true, "gold_doc": "api-rate-limits", "gold_keywords": ["3,000", "3000", "requests/min"]},
+    {"q": "What status code is returned when I exceed the rate limit?", "answerable": true, "gold_doc": "api-rate-limits", "gold_keywords": ["429", "Too Many Requests"]},
+    {"q": "How long are deleted projects kept before permanent deletion?", "answerable": true, "gold_doc": "data-retention", "gold_keywords": ["30 days", "Trash"]},
+    {"q": "How often are backups taken and how long are they kept?", "answerable": true, "gold_doc": "data-retention", "gold_keywords": ["daily", "35 days"]},
+    {"q": "What is the minimum password length?", "answerable": true, "gold_doc": "security-password-policy", "gold_keywords": ["10 characters", "at least 10"]},
+    {"q": "Is SMS supported for multi-factor authentication?", "answerable": true, "gold_doc": "security-password-policy", "gold_keywords": ["not", "SMS", "TOTP"]},
+    {"q": "How are webhook payloads signed?", "answerable": true, "gold_doc": "webhooks", "gold_keywords": ["HMAC-SHA256", "X-Meridian-Signature"]},
+    {"q": "How many times does Meridian retry a failed webhook delivery?", "answerable": true, "gold_doc": "webhooks", "gold_keywords": ["5 times", "up to 5"]},
+    {"q": "Which formats can I export my data in?", "answerable": true, "gold_doc": "data-export", "gold_keywords": ["CSV", "JSON", "Markdown"]},
+    {"q": "How long is the full workspace export download link valid?", "answerable": true, "gold_doc": "data-export", "gold_keywords": ["48 hours"]},
+    {"q": "Which regions can a workspace be hosted in?", "answerable": true, "gold_doc": "support-sla", "gold_keywords": ["Virginia", "Frankfurt", "Singapore"]},
+    {"q": "What is the uptime SLA for the Enterprise plan?", "answerable": true, "gold_doc": "support-sla", "gold_keywords": ["99.95"]},
+    {"q": "Does Meridian integrate with Salesforce?", "answerable": false, "gold_doc": null, "gold_keywords": []},
+    {"q": "What is the offline storage limit of the Meridian mobile app?", "answerable": false, "gold_doc": null, "gold_keywords": []}
+  ]
+}
